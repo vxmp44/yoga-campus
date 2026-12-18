@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yoga Campus, studio de yoga pour étudiants à Calais : cours d'une heure, prix étudiants, séance découverte à 5 €.">
+  <title>Yoga Campus - Accueil</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,400;0,700;1,400&family=Josefin+Sans:wght@400;700&display=swap">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      <img src="assets/logo.svg" alt="Yoga Campus">
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" class="actif">Accueil</a></li>
+        <li><a href="cours.html">Cours</a></li>
+        <li><a href="planning.html">Planning</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="contact.html" class="bouton-reserver">Réserver</a>
+  </header>
+
+  <main>
+    <section class="contenu hero">
+      <div>
+        <h1>Un moment pour soi.</h1>
+        <p>Du yoga à ton rythme, tout simplement.<br>Chaque jour commence par un souffle.</p>
+        <a href="cours.html" class="bouton">Découvrir les cours</a>
+      </div>
+      <img src="assets/photos/accueil.jpg" alt="Posture du pont sur une plage">
+    </section>
+
+    <div class="contenu">
+      <form class="recherche" action="planning.html">
+        <select name="quand" aria-label="Jour">
+          <option value="">Quand ?</option>
+          <option>Lundi</option>
+          <option>Mardi</option>
+          <option>Mercredi</option>
+          <option>Jeudi</option>
+          <option>Vendredi</option>
+          <option>Samedi</option>
+        </select>
+
+        <select name="type" aria-label="Type de cours">
+          <option value="">Type de cours</option>
+          <option>Hatha</option>
+          <option>Vinyasa</option>
+          <option>Doux</option>
+          <option>Relaxation</option>
+        </select>
+
+        <button type="submit">Trouver un cours</button>
+      </form>
+    </div>
+
+    <section class="contenu">
+      <h2>Pourquoi Yoga Campus ?</h2>
+      <ul class="atouts">
+        <li>🕒 Cours d'une heure</li>
+        <li>🏷️ Prix étudiant</li>
+        <li>📍 Près de la fac</li>
+      </ul>
+    </section>
+
+    <section class="contenu">
+      <h2>Nos cours</h2>
+      <div class="liste-cours">
+        <article>
+          <img src="assets/photos/doux.jpg" alt="Étirement doux">
+          <h3>Yoga Doux</h3>
+          <p>60 min · Tous niveaux</p>
+        </article>
+        <article>
+          <img src="assets/photos/relaxation.jpg" alt="Bras levés au bord de l'eau">
+          <h3>Relaxation</h3>
+          <p>60 min · Tous niveaux</p>
+        </article>
+        <article>
+          <img src="assets/photos/vinyasa.jpg" alt="Posture d'équilibre">
+          <h3>Vinyasa</h3>
+          <p>60 min · Intermédiaire</p>
+        </article>
+        <article>
+          <img src="assets/photos/hatha.jpg" alt="Posture du danseur">
+          <h3>Hatha</h3>
+          <p>60 min · Débutant</p>
+        </article>
+      </div>
+      <p><a href="cours.html">Voir le détail des cours</a></p>
+    </section>
+
+    <section class="contenu">
+      <h2>Tarifs</h2>
+      <div class="liste-tarifs">
+        <article>
+          <h3>À l'unité</h3>
+          <p>dès 10 €</p>
+        </article>
+        <article>
+          <h3>Abonnement étudiant</h3>
+          <p>65 € par mois</p>
+        </article>
+        <article>
+          <h3>Carte 10 cours</h3>
+          <p>100 €</p>
+        </article>
+      </div>
+      <p><a href="tarifs.html">Voir tous les tarifs</a></p>
+    </section>
+
+    <section class="contenu">
+      <h2>Témoignages</h2>
+      <div class="temoignages">
+        <blockquote>
+          <p>« Je n'avais jamais fait de yoga et j'avais peur de ne pas suivre. Dès la première séance, je me suis sentie à l'aise. Le lundi soir est devenu mon moment pour souffler. »</p>
+          <cite>Camille · Hatha Yoga</cite>
+        </blockquote>
+        <blockquote>
+          <p>« Après mes journées de cours, la séance Relaxation du vendredi m'aide vraiment à décompresser. L'ambiance est calme et bienveillante, je recommande ! »</p>
+          <cite>Lucas · Yoga Relaxation</cite>
+        </blockquote>
+      </div>
+      <p class="petit">Avis fictifs (projet étudiant).</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-gauche">
+      <p class="footer-horaires">
+        Lun. 18h-19h · Hatha (Débutant)<br>
+        Mar. 18h30-19h30 · Vinyasa (Interm.)<br>
+        Mer. 17h-18h · Doux<br>
+        Jeu. 19h-20h · Hatha<br>
+        Ven. 18h-19h · Relaxation<br>
+        Sam. 10h-11h15 · Vinyasa
+      </p>
+      <p>19 rue Louis David, 62100 Calais</p>
+    </div>
+
+    <div class="footer-centre">
+      <a href="https://www.tiktok.com/" target="_blank" rel="noopener"><img src="assets/tiktok.png" alt="TikTok"></a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="assets/instagram.png" alt="Instagram"></a>
+    </div>
+
+    <div class="footer-droite">
+      <a href="mentions-legales.html" class="footer-titre-droit">Mentions légales</a>
+      <ul class="footer-liens">
+        <li><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a></li>
+        <li><a href="mentions-legales.html#cgu">CGV / CGU</a></li>
+        <li><a href="mentions-legales.html#cookies">Gestion des cookies</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

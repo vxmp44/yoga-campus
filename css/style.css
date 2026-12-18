@@ -1,0 +1,554 @@
+:root {
+  --soleil: #EFD8BA;
+  --aube: #E1C1A3;
+  --terre: #D3AB91;
+  --sauge: #A9AB98;
+  --foret: #3A433E;
+  --blanc: #FFFFFF;
+  --fond: #F6F1EA;
+  --vert-fonce: #3D4640;
+  --gris-clair: #E6E8E5;
+  --gris: #CFD5D0;
+  --texte-fonce: #222222;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fond);
+  color: var(--foret);
+  font-family: "Inria Serif", serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: "Josefin Sans", sans-serif;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: var(--foret);
+}
+
+.bouton {
+  display: inline-block;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 30px;
+  background-color: var(--soleil);
+  color: var(--foret);
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.bouton:hover {
+  background-color: var(--aube);
+}
+
+header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  column-gap: 32px;
+  align-items: center;
+  padding: 10px 24px;
+  background-color: var(--vert-fonce);
+}
+
+.logo {
+  display: flex;
+}
+
+.logo img {
+  width: 75px;
+  margin-top: -19px;
+  margin-left: -4px;
+}
+
+nav ul {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: var(--blanc);
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 1.3rem;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+  opacity: 0.75;
+}
+
+nav .actif {
+  text-decoration: underline;
+}
+
+.bouton-reserver {
+  justify-self: end;
+  padding: 10px 24px;
+  border-radius: 6px;
+  background-color: var(--gris-clair);
+  color: var(--vert-fonce);
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.bouton-reserver:hover {
+  background-color: var(--gris);
+  transform: translateY(-2px);
+}
+
+footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 24px;
+  align-items: center;
+  padding: 24px 28px;
+  background-color: var(--vert-fonce);
+  color: var(--gris-clair);
+}
+
+footer p {
+  margin: 6px 0;
+}
+
+.footer-horaires {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.footer-centre img {
+  width: 26px;
+  margin: 0 4px;
+  padding: 8px;
+  border-radius: 50%;
+  background-color: var(--fond);
+}
+
+.footer-centre a:hover {
+  opacity: 0.75;
+}
+
+.footer-droite {
+  text-align: right;
+}
+
+.footer-titre-droit {
+  color: var(--gris-clair);
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.footer-liens {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+}
+
+.footer-liens a {
+  color: var(--gris);
+  font-size: 14px;
+  font-style: italic;
+  text-decoration: none;
+}
+
+.footer-titre-droit:hover,
+.footer-liens a:hover {
+  text-decoration: underline;
+}
+
+.contenu {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 5%;
+}
+
+.trois-colonnes {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+.carte {
+  padding: 20px;
+  border-radius: 16px;
+  background-color: var(--soleil);
+  text-align: center;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero div,
+.hero img {
+  width: 50%;
+}
+
+.hero img {
+  height: 300px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.recherche {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 32px;
+  padding: 20px;
+  border-radius: 16px;
+  background-color: var(--aube);
+}
+
+.recherche select,
+.recherche button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 30px;
+  background-color: var(--sauge);
+  color: var(--texte-fonce);
+  font-family: "Inria Serif", serif;
+  font-size: 16px;
+}
+
+.atouts {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  list-style: none;
+  padding: 0;
+}
+
+.atouts li {
+  padding: 16px;
+  border-radius: 16px;
+  background-color: var(--soleil);
+  text-align: center;
+}
+
+.liste-cours {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.liste-cours article {
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: var(--aube);
+}
+
+.liste-cours img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.liste-cours h3,
+.liste-cours p {
+  margin: 0;
+  padding: 6px 14px;
+}
+
+.liste-tarifs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.liste-tarifs article {
+  padding: 16px;
+  border-radius: 16px;
+  background-color: var(--sauge);
+  color: var(--texte-fonce);
+  text-align: center;
+}
+
+.liste-tarifs h3,
+.liste-tarifs p {
+  margin: 4px 0;
+}
+
+.temoignages {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+blockquote {
+  margin: 0;
+  padding: 20px;
+  border-radius: 16px;
+  background-color: var(--foret);
+  color: var(--blanc);
+}
+
+blockquote p {
+  margin-top: 0;
+  font-style: italic;
+}
+
+cite {
+  font-style: normal;
+  font-weight: bold;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulaire {
+  padding: 24px;
+  border-radius: 16px;
+  background-color: var(--aube);
+}
+
+fieldset {
+  margin: 0 0 16px;
+  padding: 0;
+  border: none;
+}
+
+legend,
+label {
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: bold;
+}
+
+legend {
+  margin-bottom: 8px;
+}
+
+.choix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.choix input {
+  position: absolute;
+  opacity: 0;
+}
+
+.choix label {
+  padding: 4px 16px;
+  border-radius: 30px;
+  background-color: var(--blanc);
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.choix input:checked + label {
+  background-color: var(--foret);
+  color: var(--blanc);
+}
+
+.choix input:focus + label {
+  outline: 3px solid var(--foret);
+}
+
+.champ {
+  margin-bottom: 16px;
+}
+
+.champ label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--sauge);
+  border-radius: 8px;
+  background-color: var(--blanc);
+  font-family: "Inria Serif", serif;
+  font-size: 16px;
+}
+
+.champ textarea {
+  height: 130px;
+}
+
+.formulaire .bouton,
+.carte .bouton {
+  background-color: var(--foret);
+  color: var(--blanc);
+}
+
+.infos {
+  margin-bottom: 24px;
+  padding: 20px 30px;
+  border-radius: 16px;
+  background-color: var(--aube);
+}
+
+.plan {
+  flex: 1;
+  width: 100%;
+  min-height: 300px;
+  border: none;
+  border-radius: 16px;
+}
+
+.prix {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.cours {
+  margin-bottom: 24px;
+  padding: 20px 30px;
+  border-left: 12px solid var(--sauge);
+  border-radius: 16px;
+  background-color: var(--blanc);
+}
+
+.debutant,
+.intermediaire,
+.tous {
+  padding: 2px 12px;
+  border-radius: 20px;
+}
+
+.debutant {
+  background-color: var(--soleil);
+}
+
+.intermediaire {
+  background-color: var(--terre);
+}
+
+.tous {
+  border: 1px solid var(--sauge);
+  background-color: var(--blanc);
+}
+
+.tableau {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--blanc);
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--soleil);
+}
+
+th {
+  background-color: var(--foret);
+  color: var(--blanc);
+}
+
+.encadre {
+  margin-top: 30px;
+  padding: 20px 30px;
+  border-radius: 16px;
+  background-color: var(--aube);
+}
+
+.conseillee {
+  border: 3px solid var(--foret);
+}
+
+.petit {
+  font-size: 14px;
+  font-style: italic;
+}
+
+@media (max-width: 800px) {
+  header {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 10px;
+    padding: 10px 16px;
+  }
+
+  nav {
+    grid-column: 1 / 3;
+    grid-row: 2;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 18px;
+  }
+
+  nav a {
+    font-size: 1.05rem;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero div,
+  .hero img {
+    width: 100%;
+  }
+
+  .trois-colonnes,
+  .recherche,
+  .atouts,
+  .liste-tarifs,
+  .temoignages,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .liste-cours {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-droite {
+    text-align: center;
+  }
+}
