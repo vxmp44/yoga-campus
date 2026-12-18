@@ -1,7 +1,7 @@
 # Yoga Campus - site HTML/CSS (SAÉ Web)
 
 Site du studio Yoga Campus, codé d'après la maquette 2 validée par le client.
-Uniquement du HTML et du CSS. Pour l'ouvrir : double-cliquer sur `index.html`.
+Uniquement du HTML et du CSS. En ligne : https://vxmp44.github.io/yoga-campus/ (ou double-cliquer sur `index.html`).
 
 ## Fichiers
 
@@ -16,7 +16,7 @@ Uniquement du HTML et du CSS. Pour l'ouvrir : double-cliquer sur `index.html`.
 
 ## Comment c'est fait
 
-- Accueil repris de la page d'Amaury, contact repris de la page de Kevin, header et footer de l'équipe.
+- Pages, header et footer réalisés par l'équipe projet, puis fusionnés dans un seul CSS.
 - Le header et le footer sont les mêmes sur toutes les pages. La page en cours a la classe `actif` dans le menu.
 - Toutes les couleurs sont dans des variables en haut du CSS (`var(--foret)`, `var(--soleil)`...).
 - Polices du moodboard : Josefin Sans (titres) et Inria Serif (texte), via Google Fonts.
